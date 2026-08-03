@@ -10,4 +10,5 @@ print('age', age)
 print('city', city)
 print('language', language)
 
-print("My name is",name,"I am",age,"years old. I live in",city,"and I love programming in",language)            
+print("My name is",name,"I am",age,"years old. I live in",city,"and I love programming in",language)      
+print(f"My name is {name}. I am {age} years old. I live in {city} and I love programming in {language}.")      
