@@ -30,3 +30,7 @@ vs code
 Guthub
 
 # day01-   Variables
+
+# day02 -data types
+
+# day03- input and oprators
