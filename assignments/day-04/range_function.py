@@ -11,6 +11,7 @@ for variable in sequence:
 
 for i in range(5):
     print("Welocome to Python Learning !")
+    print(i)
 
 for i in range(100,120):   #it only prints till 119 
     print(i)    
