@@ -1,8 +1,8 @@
 '''
 Author=Akash Pawar
 Sprint-06
-Assignment-02
-Desc: Create functions  for mathematical operations
+Assignment-05
+Desc: Create functions  for factorial operations
 '''
 def factorial(num) :
  sum=1

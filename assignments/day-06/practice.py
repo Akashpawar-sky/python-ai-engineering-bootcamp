@@ -19,12 +19,12 @@ function_name()
 
 #with parameters
 
-def greet(name) :
+def greet1(name) :
  print(f'hello {name}')
 
 
-greet('rahul')
-greet('Akash')
+greet1('rahul')
+greet1('Akash')
 
 #return  
 def normal():
