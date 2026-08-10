@@ -54,6 +54,15 @@ print(students2[-1],"  last itme befor pop")
 students2.pop()
 print(students2[-1],"  last itme after pop")
 
+# But pop() can also take an index:
+
+students.pop(1)
+
+#So remember:
+
+ # remove(value)
+ # pop(index)
+
 
 # len(): returns length
 
